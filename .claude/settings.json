@@ -1,0 +1,51 @@
+{
+  "permissions": {
+    "allow": [
+      "Read",
+      "Grep",
+      "Glob",
+      "Edit(app/**)",
+      "Edit(functions/**)",
+      "Edit(tests/**)",
+      "Edit(tools/**)",
+      "Edit(.agent/**)",
+      "Edit(firestore.rules)",
+      "Edit(firebase.json)",
+      "Edit(*.md)",
+      "Bash(git status:*)",
+      "Bash(git diff:*)",
+      "Bash(git log:*)",
+      "Bash(git show:*)",
+      "Bash(git worktree:*)",
+      "Bash(ls:*)",
+      "Bash(cat:*)",
+      "Bash(grep:*)",
+      "Bash(node --test:*)",
+      "Bash(npm test:*)",
+      "Bash(npm run test:*)",
+      "Bash(npm install:*)",
+      "Bash(firebase emulators:exec:*)",
+      "Bash(./gradlew :app:assembleDebug:*)"
+    ],
+    "deny": [
+      "Bash(git push:*)",
+      "Bash(git pull:*)",
+      "Bash(git merge:*)",
+      "Bash(git commit:*)",
+      "Bash(git reset:*)",
+      "Bash(git checkout:*)",
+      "Bash(git switch:*)",
+      "Bash(git rebase:*)",
+      "Bash(git branch -D:*)",
+      "Bash(firebase deploy:*)",
+      "Bash(sudo:*)",
+      "Bash(rm -rf:*)",
+      "Edit(.claude/**)",
+      "Edit(.git/**)",
+      "Edit(**/google-services.json)",
+      "Edit(**/local.properties)",
+      "Edit(**/*.jks)",
+      "Edit(**/*.keystore)"
+    ]
+  }
+}
