@@ -9,7 +9,7 @@ Lider tutar. Her görev başında ve sonunda güncellenir. Durumlar: `beklemede`
 
 ## Notlar
 
-- Birleştirme (kullanıcı devretti): `task/V8V9` → `feat/android-iskelet` fast-forward, tepe `cb6293e`. `main` birleştirilmedi, push yapılmadı.
+- Birleştirme (kullanıcı devretti): `task/V8V9` → `feat/auth-resend-seed` (PR #2 ile merge edildi), tepe `cb6293e`. `main` PR #2 ve #3 ile birleştirildi (`962e37f`).
 
 - Pilot: V8 ve V9 sırayla, aynı `emulator` kaynağı için. Doğrulayıcı her ikisini bağımsız kontrol eder.
 - Pilot betiği: `/tmp/pilot-v8v9/tests/rules/pilot.mjs`, çalıştırma: `firebase emulators:exec --only firestore,functions --project demo-kuafor-pilot --config firebase.json "cd tests/rules && node pilot.mjs"` (JDK 17: `~/.jdks/jdk-17.0.21+9/bin`). Çıktı: `/tmp/pilot-v8v9/run1.log`.
