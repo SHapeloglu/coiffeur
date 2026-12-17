@@ -72,6 +72,7 @@ client'tan değiştirilemez.
 
 ## Henüz yapılmamış olanlar
 
-Detaylı liste `TASK.md` içinde. Özetle: login/OTP ekranı, işletme yönetim
-paneli (adisyon/kasa/prim), ödeme entegrasyonu, geohash bazlı ölçeklenebilir
-konum sorgusu, push bildirim Cloud Function'ları.
+Detaylı liste `TASK.md` içinde. Özetle: login/OTP ekranı kodu yazıldı ama
+cihazda test edilmedi; işletme yönetim paneli (adisyon/kasa/prim), ödeme
+entegrasyonu, geohash bazlı ölçeklenebilir konum sorgusu, push bildirim
+Cloud Function'ları ve randevu iptali yapılmadı.

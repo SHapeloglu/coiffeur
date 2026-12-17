@@ -35,7 +35,7 @@ Aşağıdaki parçalar kodda mevcut ve `assembleDebug` ile (sahte `google-servic
       sahte `google-services.json` ile), cihazda test edilmedi. Kapsam:
       `AuthRepository`, `AuthViewModel`, `LoginScreen`, `NavGraph` Splash
       oturum kontrolü (oturum yoksa Login'e, varsa Home'a yönlendirme).
-      Açık kalan: "Kodu tekrar gönder" yok (`ForceResendingToken` saklanmıyor).
+      "Kodu tekrar gönder" eklendi (`ForceResendingToken` saklanıyor, 30 sn bekleme); cihazda test edilmedi.
       (`bookAppointment` oturum yoksa `NotSignedInException` fırlatıyor.)
 - [ ] **Firebase Console: Phone Auth** — Authentication içinde Phone
       sağlayıcısı etkinleştirilmeli. Durum doğrulanmalı (konsolda kontrol
@@ -43,10 +43,10 @@ Aşağıdaki parçalar kodda mevcut ve `assembleDebug` ile (sahte `google-servic
 - [ ] **Firebase Console: SHA-256 parmak izi** — Uygulamanın debug ve release
       SHA-256 değerleri Firebase'e eklenmeli; Phone Auth için gerekli.
       Doğrulanmalı.
-- [ ] **Firestore'a başlangıç verisi** — En az 1 `shop`, birkaç
-      `service`, `barber` ve `slot` dokümanı elle veya bir seed script
-      ile eklenmeli, aksi halde tüm ekranlar boş görünür. (Repoda seed
-      script yok.)
+- [~] **Firestore'a başlangıç verisi** — En az 1 `shop`, birkaç
+      `service`, `barber` ve `slot` dokümanı gerekli, aksi halde tüm ekranlar
+      boş görünür. `tools/seed/seed.mjs` yalnızca emülatöre yazıyor (2 dükkan,
+      4 hizmet, 4 berber, 192 slot). Gerçek proje için veri ve betik yok.
 - [ ] **Gerçek konum izni akışı** — `ACCESS_FINE_LOCATION` ve
       `ACCESS_COARSE_LOCATION` izinleri `AndroidManifest.xml`'de tanımlı,
       ama kodda konum alan bir yer yok. İzin isteği ve

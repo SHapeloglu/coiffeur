@@ -176,3 +176,26 @@ birleştirilebilir durumda, `main` değişmedi.
 **Hâlâ doğrulanmadı:** gerçek `google-services.json` ile derleme, cihazda Login/OTP,
 Firebase Console ayarları, deploy, `bookAppointment`'ın gerçek istemciyle eşzamanlı testi.
 
+---
+
+## Oturum 6 — 2026-12-17 — Birleştirmeler, slot kilidi PR'ı, belge senkronu
+
+**Yapılanlar:**
+- V8 (`/` içeren id) ve V9 (geçmiş tarihli slot) düzeltmeleri `feat/auth-resend-seed` üzerinden PR #2 ile `main`'e girdi. PR #3 (`fix/owner-rating-guard`, dükkan puanı elle değiştirilemez) da merge edildi (`main` = `962e37f`).
+- Randevusuz slot kilidi için PR #4 (`fix/slot-lock-expiry`) açıldı: `lockedAt` sunucu zamanı, trigger'da temizleme, zamanlanmış `releaseExpiredSlotLocks` temizliği. Açık, deploy edilmedi.
+- Tohum betiği `tools/seed/seed.mjs` yalnızca emülatöre yazıyor (192 slot, tarihler Europe/Istanbul'a göre bugünden itibaren).
+- Gizlilik politikası taslağı `main`'de; yayınlanmadı.
+- Belgeler koda göre düzeltildi: "Kodu tekrar gönder" ve seed durumu, CLAUDE.md'deki yapılmamış listesi, trigger test yolu/komutu (`--project` gerekli).
+
+**Doğrulama (feat dalı / PR #4 dalı):**
+- `functions` birim testi: 24/24.
+- Trigger emülatör testi: 11/11 (feat), 15/15 (PR #4, doğru proje ID'siyle).
+- Kural testi: 30 senaryo (feat), 36 (PR #4).
+
+**Açık kalanlar:**
+- Firebase girişi ve canlı proje ID'si yok; deploy ve PR #4 merge bunu bekliyor.
+- `chore/agent-harness` GitHub'a gönderildi (`518e4c5`), PR açılmadı.
+- Test sayıları ve slot kuralı satırları PR #4 merge edildikten sonra yeniden yazılacak.
+
+**Sıradaki adım:** `google-services.json` ile emülatörde uygulama denemesi, ardından Firebase girişi ve deploy.
+
