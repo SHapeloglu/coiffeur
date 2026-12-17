@@ -6,13 +6,13 @@ ve 2 berber, her berber için yarından itibaren 3 gün (Türkiye saati) 10:00�
 
 ## Çalıştırma
 
-Kökten (`/home/yeliz/coiffeur`):
+Repo kökünden:
 
 ```bash
 firebase emulators:exec --only firestore --project demo-kuafor "node tools/seed/seed.mjs"
 ```
 
-Java gerektirir (emülatör için). Bu makinede JDK 17 `~/.jdks/jdk-17.0.21+9` altında.
+Java gerektirir (emülatör için). JDK 17 gerekir (ör. `JAVA_HOME` ayarlı bir JDK 17).
 
 ## Güvenlik
 
