@@ -1,7 +1,7 @@
 # Gizlilik Politikası — TASLAK
 
 > **Bu bir taslaktır.** Yayınlanmadan önce hukuki inceleme yapılmalı (KVKK uyumu dahil). Köşeli parantez içindeki alanlar doldurulmadı.
-> Taslak, mevcut kod tabanındaki veri modellerine ve manifest izinlerine göre yazıldı. Henüz yazılmamış özellikler (giriş, konum kullanımı, bildirimler) "planlanan" olarak işaretlendi ve yayından önce gözden geçirilmeli.
+> Taslak, mevcut kod tabanındaki veri modellerine ve manifest izinlerine göre yazıldı. Henüz tamamlanmamış özellikler (konum kullanımı, bildirimler; giriş kodu yazıldı ama cihazda test edilmedi) "planlanan" olarak işaretlendi ve yayından önce gözden geçirilmeli.
 
 **Son güncelleme:** [tarih]
 **Veri sorumlusu:** [şirket/kişi adı, adres]
@@ -17,7 +17,7 @@ Bu politika, coiffeur mobil uygulamasının (Android) ve ilgili web sayfaların�
 
 | Veri | Kimden / nasıl | Amaç |
 |---|---|---|
-| Telefon numarası | Giriş sırasında kullanıcının girdiği numara (planlanan: SMS doğrulama) | Hesap oluşturma ve kimlik doğrulama |
+| Telefon numarası | Giriş sırasında kullanıcının girdiği numara (SMS doğrulama; cihazda test edilmedi) | Hesap oluşturma ve kimlik doğrulama |
 | Firebase kullanıcı kimliği (uid) | Firebase Authentication tarafından oluşturulur | Randevu ve yorumların hesaba bağlanması |
 | Ad / görünen ad | Yorum yazarken gösterilen isim | Yorumlarda kimlik gösterimi |
 | Randevu bilgileri | Seçilen kuaför, berber, hizmet, tarih, saat, ücret | Randevunun oluşturulması ve gösterilmesi |
