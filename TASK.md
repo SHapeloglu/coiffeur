@@ -61,17 +61,17 @@ Aşağıdaki parçalar kodda mevcut ve `assembleDebug` ile (sahte `google-servic
 - [~] **`averageRating` güncelleme Cloud Function'ı** — `onReviewCreated`
       (`functions/index.js`) yazıldı: yorum oluşunca dükkanın
       `averageRating` ve `reviewCount` alanlarını transaction ile yeniden
-      hesaplar. `functions` içindeki testler 16/16 geçti; emülatörde (`functions/emulator`) yorum sonrası ortalama doğrulandı. Deploy edilmedi. `addReview` ve `getReviews` henüz
+      hesaplar. `functions` içindeki testler 24/24 geçti; emülatörde (`functions/emulator`) yorum sonrası ortalama doğrulandı. Deploy edilmedi. `addReview` ve `getReviews` henüz
       yazılmadı; `reviews` için yalnızca create kuralı var.
 - [~] **Randevu doğrulama Cloud Function'ı** — `onAppointmentCreated`
       (`functions/index.js`) yeni randevuda slot (`isBooked`), hizmet ve
       fiyat (`totalPriceTL`) kontrolü yapar; geçersizse randevuyu
       `REJECTED` + `rejectReason` ile işaretler ve slot bu randevuya
       aitse kilidi (`isBooked = false`) açar. Trigger istemcinin yazmasından
-      sonra çalışır (kuralla tam çözüm değil, bkz. `BACKLOG.md`). Aynı slota daha önce oluşturulmuş geçerli bir randevu varsa yenisini `SLOT_ALREADY_TAKEN` ile reddeder (çift rezervasyon). Emülatörde 7/7 doğrulandı. Deploy edilmedi.
+      sonra çalışır (kuralla tam çözüm değil, bkz. `BACKLOG.md`). Aynı slota daha önce oluşturulmuş geçerli bir randevu varsa yenisini `SLOT_ALREADY_TAKEN` ile reddeder (çift rezervasyon). Emülatörde 11/11 doğrulandı. Deploy edilmedi.
 - [~] **Firestore kuralları sıkılaştırma** — `appointments` ve `reviews`
       create kurallarında `keys().hasOnly(...)` ve alan tipi/aralık
-      kontrolleri eklendi. `tests/rules`: 28 senaryo (25 normal, 3 `[AÇIK]`) geçiyor. Deploy edilmedi.
+      kontrolleri eklendi. `tests/rules`: 34 senaryo (31 normal, 3 `[AÇIK]`) geçiyor. Deploy edilmedi.
 - [ ] **Cloud Functions ve kuralların deploy'u** — `functions/` ve
       `firestore.rules` gerçek Firebase projesine yüklenmeli. Kökte `firebase.json` (kurallar ve emülatör ayarları) var; proje bağlantısı için `.firebaserc` yok, `firebase use` ile oluşturulmalı.
 - [ ] **Randevusuz slot kilidi temizliği** — Müşteri slotu `isBooked = true`
